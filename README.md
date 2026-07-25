@@ -4,6 +4,12 @@ A web-based Job Application Tracker built with **Django** and **Bootstrap 5**. T
 
 ---
 
+## Demo Video
+
+🎥 Watch the project demonstration here:
+
+[▶️ Job Application Tracker Demo](https://drive.google.com/file/d/1WvHl3Yav8wxHoFhvGLvpL2REyqNvuwhM/view?usp=sharing)
+
 ## Features
 
 - Dashboard with application statistics
@@ -210,22 +216,6 @@ Method : GET
 Path : /jobs/
 ----------------------------------------
 ```
-
----
-
-## Screenshots
-
-### Dashboard
-
-(Add Dashboard Screenshot Here)
-
-### Job List
-
-(Add Job List Screenshot Here)
-
-### Add Application
-
-(Add Add Application Screenshot Here)
 
 ---
 
